@@ -1,130 +1,138 @@
-# Vinay Sharma
+<div align="center">
+
+# 👋 Vinay Sharma
 
 ### Data Analytics • Applied ML • AI Engineering
 
-Building data-driven systems from business analysis and
-predictive modeling to production AI applications.
+Building data-driven systems from **business analysis** and  
+**predictive modeling** to **production AI applications**.
+
+</div>
 
 ---
 
-## 01 | Data & Business Analytics
+## 📊 01 | Data & Business Analytics
 
-Business problems → SQL → analysis → visualization → decisions
+> **Business Problems → SQL → Analysis → Visualization → Decisions**
 
-### E-Commerce SQL Business Analysis
+### 🛒 E-Commerce SQL Business Analysis
+
 Customer, revenue and operational analysis using PostgreSQL.
 
-`PostgreSQL` `SQL` `Business Analytics`
+**Tech:** `PostgreSQL` `SQL` `Business Analytics`
 
-[View Repository]
+🔗 [View Repository]
 
-### Customer Support Operations Analysis
+<br>
+
+### 🎧 Customer Support Operations Analysis
+
 Analysis of support performance, bottlenecks and operational KPIs.
 
-`SQL` `Python` `Power BI`
+**Tech:** `SQL` `Python` `Power BI`
 
-[View Repository]
+🔗 [View Repository]
 
-### E-Commerce Campaign Performance Analysis
+<br>
+
+### 📈 E-Commerce Campaign Performance Analysis
+
 Campaign performance and revenue analysis using Excel and Power BI.
 
-`Excel` `Power BI` `Marketing Analytics`
+**Tech:** `Excel` `Power BI` `Marketing Analytics`
 
-[View Repository]
+🔗 [View Repository]
+
+<br>
 
 ---
 
-## 02 | Data Science & Machine Learning
+## 🧠 02 | Data Science & Machine Learning
 
-Data → features → models → evaluation → business decisions
+> **Data → Features → Models → Evaluation → Business Decisions**
 
-### Customer Segmentation & Behavior Analysis
-Behavioral segmentation for identifying valuable customer groups
+### 👥 Customer Segmentation & Behavior Analysis
+
+Behavioral segmentation for identifying valuable customer groups  
 and actionable customer patterns.
 
-`Python` `Pandas` `scikit-learn` `SQL`
+**Tech:** `Python` `Pandas` `scikit-learn` `SQL`
 
-[View Repository]
+🔗 [View Repository]
 
-### [Future Strong DS Project]
-Forecasting / churn / optimization / experimentation.
+<br>
+
+### 🔬 Future Strong DS Project
+
+`Forecasting` • `Churn` • `Optimization` • `Experimentation`
+
+<br>
 
 ---
 
-## 03 | AI Engineering
+## 🤖 03 | AI Engineering
 
-Models + LLMs → APIs → retrieval → intelligent applications
+> **Models + LLMs → APIs → Retrieval → Intelligent Applications**
 
-### SmartOps / AI Operations Intelligence ⭐
+### ⭐ SmartOps / AI Operations Intelligence
 
-End-to-end operations intelligence system combining analytics,
+End-to-end operations intelligence system combining analytics,  
 machine learning and LLM-powered decision support.
 
-`Python` `FastAPI` `RAG` `ChromaDB` `LLM APIs`
+**Tech:**  
+`Python` `FastAPI` `RAG` `ChromaDB` `LLM APIs`  
 `XGBoost` `Prophet` `Isolation Forest`
 
-[View Repository]
+🔗 [View Repository]
 
-### Future AI Engineering System
+<br>
 
-Advanced RAG / agents / tool calling / evaluation.
+### 🧩 Future AI Engineering System
+
+`Advanced RAG` • `Agents` • `Tool Calling` • `Evaluation`
+
+<br>
 
 ---
 
-## 04 | Production Engineering
+## ⚙️ 04 | Production Engineering
 
-Applications → testing → containers → CI/CD → deployment → monitoring
+> **Applications → Testing → Containers → CI/CD → Deployment → Monitoring**
 
-### Production ML / Backend System
+### 🏗️ Production ML / Backend System
 
 Production-oriented system demonstrating:
 
-`FastAPI`
-`PostgreSQL`
-`SQLAlchemy`
-`Pytest`
-`Docker`
-`GitHub Actions`
-`CI/CD`
-`MLflow`
-`AWS/GCP`
+`FastAPI` • `PostgreSQL` • `SQLAlchemy` • `Pytest`  
+`Docker` • `GitHub Actions` • `CI/CD` • `MLflow` • `AWS/GCP`
 
-[View Repository]
+🔗 [View Repository]
+
+<br>
 
 ---
 
-## Technical Stack
+## 🛠️ Technical Stack
 
-**Analytics**
-SQL • PostgreSQL • Pandas • Excel • Power BI
-
-**Machine Learning**
-scikit-learn • XGBoost • Prophet • Statistics
-
-**AI**
-LLM APIs • RAG • ChromaDB • AI Agents
-
-**Engineering**
-Python • FastAPI • PostgreSQL • Docker • GitHub Actions • MLflow
+| Area | Technologies |
+|---|---|
+| **📊 Analytics** | SQL • PostgreSQL • Pandas • Excel • Power BI |
+| **🧠 Machine Learning** | scikit-learn • XGBoost • Prophet • Statistics |
+| **🤖 AI** | LLM APIs • RAG • ChromaDB • AI Agents |
+| **⚙️ Engineering** | Python • FastAPI • PostgreSQL • Docker • GitHub Actions • MLflow |
 
 ---
 
-## Current Focus
+## 🎯 Current Focus
 
-Building production-grade data and AI systems with stronger
-backend engineering, testing, deployment and MLOps practices.
+Building production-grade **data and AI systems** with stronger:
 
-<!--
-**vinayuser102/vinayuser102** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+`Backend Engineering` • `Testing` • `Deployment` • `MLOps`
 
-Here are some ideas to get you started:
+<br>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<div align="center">
+
+### Analytics → Machine Learning → AI Engineering → Production
+
+</div>
